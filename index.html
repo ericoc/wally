@@ -7,23 +7,23 @@
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <title>Wally the Rat</title>
         <link href="lightbox/dist/css/lightbox.min.css" rel="stylesheet">
-        <script src="lightbox/dist/js/lightbox-plus-jquery.min.js"></script>
+        <script src="lightbox/dist/js/lightbox-plus-jquery.min.js" defer></script>
         <style>
             header { text-align: center; }
             #obituary { border-bottom: 0.25rem solid #000; border-top: 0.25rem solid #000; padding: 1rem; }
             #donate { text-align: right; }
             #gallery { margin: auto; padding: 1rem; text-align: center; }
             #gallery a { text-decoration: none; }
-            #gallery img { border-color: #000; border-radius: 1rem; border-style: solid; border-width: 0.25rem; width: 25%; }
+            #gallery img { border-color: #000; border-radius: 1rem; border-style: solid; border-width: 0.25rem; height: auto; width: 25%; }
             @media (max-width: 600px) { #gallery img { width: 90%; } }
             #removal, #opening, #repair { display: inline; }
         </style>
     </head>
     <body>
         <header>
-            <h1 title="Wally the Rat"><a href="index.html">Wally the Rat</a></h1>
-            <h2 title="? - December 8, 2026">? - December 8, 2026</h2>
-            <h3 title="In Memoriam"><i>In Memoriam</i></h3>
+            <h1><a href="index.html">Wally the Rat</a></h1>
+            <h2>? - December 8, 2026</h2>
+            <h3><i>In Memoriam</i></h3>
         </header>
         <main>
             <div id="obituary">
@@ -47,19 +47,19 @@
             </div>
             <div id="gallery">
                 <div id="removal">
-                    <a href="images/1_removed.jpg" data-lightbox="wally" data-title="Removed" title="Removed"><img src="images/thumbs/1_removed.jpg" loading="lazy" alt="Removed"></a>
-                    <a href="images/2_removed_closeup.jpg" data-lightbox="wally" data-title="Removed Closeup" title="Removed Closeup"><img src="images/thumbs/2_removed_closeup.jpg" loading="lazy" alt="Removed Closeup"></a>
+                    <a href="images/1_removed.jpg" data-lightbox="wally" data-title="Removed" title="Removed"><img src="images/thumbs/1_removed.jpg" width="600" height="450" loading="lazy" alt="Removed"></a>
+                    <a href="images/2_removed_closeup.jpg" data-lightbox="wally" data-title="Removed Closeup" title="Removed Closeup"><img src="images/thumbs/2_removed_closeup.jpg" width="600" height="567" loading="lazy" alt="Removed Closeup"></a>
                 </div>
                 <div id="opening">
-                    <a href="images/3_opening.jpg" data-lightbox="wally" data-title="Opening" title="Opening"><img src="images/thumbs/3_opening.jpg" loading="lazy" alt="Opening"></a>
-                    <a href="images/4_opening2.jpg" data-lightbox="wally" data-title="Opening 2" title="Opening 2"><img src="images/thumbs/4_opening2.jpg" loading="lazy" alt="Opening 2"></a>
-                    <a href="images/5_opening_closeup.jpg" data-lightbox="wally" data-title="Opening Closeup" title="Opening Closeup"><img src="images/thumbs/5_opening_closeup.jpg" loading="lazy" alt="Opening Closeup"></a>
+                    <a href="images/3_opening.jpg" data-lightbox="wally" data-title="Opening" title="Opening"><img src="images/thumbs/3_opening.jpg" width="450" height="600" loading="lazy" alt="Opening"></a>
+                    <a href="images/4_opening2.jpg" data-lightbox="wally" data-title="Opening 2" title="Opening 2"><img src="images/thumbs/4_opening2.jpg" width="450" height="600" loading="lazy" alt="Opening 2"></a>
+                    <a href="images/5_opening_closeup.jpg" data-lightbox="wally" data-title="Opening Closeup" title="Opening Closeup"><img src="images/thumbs/5_opening_closeup.jpg" width="450" height="600" loading="lazy" alt="Opening Closeup"></a>
                 </div>
                 <div id="repair">
-                    <a href="images/6_paint.jpg" data-lightbox="wally" data-title="Paint" title="Paint"><img src="images/thumbs/6_paint.jpg" loading="lazy" alt="Paint"></a>
-                    <a href="images/7_repair_prep.jpg" data-lightbox="wally" data-title="Repair Preparation" title="Repair Preparation"><img src="images/thumbs/7_repair_prep.jpg" loading="lazy" alt="Repair Preparation"></a>
-                    <a href="images/8_repair_prep2.jpg" data-lightbox="wally" data-title="Repair Preparation 2" title="Repair Preparation 2"><img src="images/thumbs/8_repair_prep2.jpg" loading="lazy" alt="Repair Preparation 2"></a>
-                    <a href="images/9_repaired.jpg" data-lightbox="wally" data-title="Repaired" title="Repaired"><img src="images/thumbs/9_repaired.jpg" loading="lazy" alt="Repaired"></a>
+                    <a href="images/6_paint.jpg" data-lightbox="wally" data-title="Paint" title="Paint"><img src="images/thumbs/6_paint.jpg" width="450" height="600" loading="lazy" alt="Paint"></a>
+                    <a href="images/7_repair_prep.jpg" data-lightbox="wally" data-title="Repair Preparation" title="Repair Preparation"><img src="images/thumbs/7_repair_prep.jpg" width="450" height="600" loading="lazy" alt="Repair Preparation"></a>
+                    <a href="images/8_repair_prep2.jpg" data-lightbox="wally" data-title="Repair Preparation 2" title="Repair Preparation 2"><img src="images/thumbs/8_repair_prep2.jpg" width="450" height="600" loading="lazy" alt="Repair Preparation 2"></a>
+                    <a href="images/9_repaired.jpg" data-lightbox="wally" data-title="Repaired" title="Repaired"><img src="images/thumbs/9_repaired.jpg" width="450" height="600" loading="lazy" alt="Repaired"></a>
                 </div>
             </div>
         </main>
